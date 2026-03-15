@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0">
+
+  <channel>
+    <title>ABC</title>
+    <link>https://www.abc.es/</link>
+    <description>Últimas noticias de España y el mundo hoy</description>
+    <copyright>DIARIO ABC, S.L.</copyright>
+
+
+<!-- ITEM 1 -->
+    <item>
+      <title>España reubica en zonas seguras a los militares de operaciones especiales en Irak</title>
+      <link>https://www.abc.es/espana/espana-reubica-zonas-seguras-militares-operaciones-especiales-20260315113815-nt.html</link>
+      <description>El viernes falleció un soldado francés desplegado en el kurdistán iraquí</description>
+      <author>Pilar de la Cuesta</author>
+      <pubDate>15/03/26</pubDate>
+      <enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/03/15/Operadores_del_SOTG_XXIII_CTS-RLEPbifTpBJYYN25xz1z5AL-758x531@diario_abc.jpg" length="102400" type="image/jpeg" />
+    </item>
+
+
+<!-- ITEM 2 -->
+    <item>
+      <title>Estallido en Cuba contra el castrismo: «No queremos luz, queremos libertad»</title>
+      <link>https://www.abc.es/internacional/reportaje-cuba-20260314040019-nt.html</link>
+      <description>Tras el anuncio del régimen de negociar con EE.UU. forzado por su falta de petróleo, las protestas desembocan en el asalto y quema de la sede del Partido Comunista en la ciudad de Morón</description>
+      <author>Camila Acosta</author>
+      <pubDate>15/03/26</pubDate>
+    </item>
+
+
+<!-- ITEM 3 -->
+    <item>
+      <title>Sima Shine: «Esta guerra no será larga, terminará en dos o tres semanas, o incluso menos»</title>
+      <link>https://www.abc.es/internacional/sima-shine-20260316040028-nt.html</link>
+      <description>Experta del Instituto de Estudios de Seguridad Nacional y exjefa de Investigación del Mossad, no cree que Irán estuviera cerca de la bomba atómica, pero alerta de su amenaza terrorista en Europa</description>
+      <author>Jose Ignacio de la Torre</author>
+      <pubDate>15/03/26</pubDate>
+      <enclosure url="https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/03/16/1508378762-RZCIZguvs0KgImXouNMfLsL-758x531@diario_abc.jpg" length="102400" type="image/jpeg" />
+    </item>
+
+
+<!-- ITEM 4 -->
+    <item>
+      <title>Pollán, tras ejercer su derecho a voto, carga contra «algunos medios» por «demonizar» a Vox</title>
+      <link>https://www.abc.es/espana/castilla-leon/pollan-tras-ejercer-derecho-voto-carga-medios-20260315110130-nt.html</link>
+      <description>El candidato vota en Escuelas Viejas de Carbajal de la Legua (León)</description>
+      <author>ABC</author>
+      <pubDate>15/03/26</pubDate>
+    </item>
+
+
+<!-- ITEM 5 -->
+    <item>
+      <title>Elecciones Castilla y León 2026, en directo: datos de participación, votaciones y últimas noticias de la jornada electoral hoy</title>
+      <link>https://www.abc.es/espana/castilla-leon/elecciones-castilla-leon-2026-directo-votaciones-resultados-sondeo-ganador-20260315173016-di.html</link>
+      <description>Sigue en directo la última hora de la jornada electoral en Castilla y León, con los primeros datos de participación, cómo van las votaciones y las últimas noticias hoy, 15 de marzo</description>
+      <author>María Albert</author>
+      <pubDate>15/03/26</pubDate>
+      
+      <enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/03/15/manueco-U20658981798IFG-U201187546452UjE-758x531@diario_abc.jpg" length="102400" type="image/jpeg" />
+    </item>
+
+
+    </channel>
+</rss>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
